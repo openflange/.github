@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>OpenFlange</b> is an independent open standard for composable data processing: every step declares<br>
+  <b>OpenFlange</b> is an independent open standard for composable data processing: every step declares
   what it takes, what it gives and how to run it, so steps written in any language connect without glue code.
 </p>
 
