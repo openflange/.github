@@ -22,7 +22,7 @@
   <a href="https://openflange.com/"><b>Browse pipes</b></a>
 </p>
 
-> **Draft v0.1, experimental.** Expect breaking changes before 1.0. There is no tagged release yet; the tools install from source.
+> **Draft v0.1, experimental.** Expect breaking changes before 1.0. The first release, [v0.0.1](https://github.com/openflange/openflange-go/releases/tag/v0.0.1), installs with `go install`; prebuilt binaries are planned.
 
 ## The problem
 
@@ -83,8 +83,8 @@ completed in 277µs — email: 1 record
 Both files are condensed from [`examples/email`](https://github.com/openflange/openflange-go/tree/main/examples/email) in the reference implementation, which adds descriptions, parameters and tests. To run the original:
 
 ```sh
-go install github.com/openflange/openflange-go/cmd/openflange@main
-git clone https://github.com/openflange/openflange-go && cd openflange-go
+go install github.com/openflange/openflange-go/cmd/openflange@v0.0.1
+git clone --branch v0.0.1 https://github.com/openflange/openflange-go && cd openflange-go
 printf '"Alice@Example.COM"\n' | openflange run ./examples/email/normalize-and-mask-email
 ```
 
